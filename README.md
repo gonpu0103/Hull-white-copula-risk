@@ -9,12 +9,12 @@ Quantitative short-rate risk and dependence study refactored from graduate cours
 ## Repository Structure
 - `src/`: reusable modules (`curve.py`, `hull_white.py`, `risk_metrics.py`, `copulas.py`).
 - `notebooks/01_walkthrough.ipynb`: step-by-step execution and commentary.
-- `outputs/figures/`: exported charts linked below.
+- `outputs/`: exported charts linked below.
 - `reports/`: original coursework PDF kept as an annex.
 
 ## Calibration & Model Assumptions
 - Validates theoretical vs. Monte Carlo discount factors $P(0,T)$ and documents the approximation of treating $\theta(t)$ as roughly constant over short horizons (e.g., 10 business days).
-- ![Calibration Curve](outputs/figures/calibration_curve.png)
+- ![Calibration Curve](outputs/calibration_curve.png)
 
 ## Risk Attribution & Stress Scenarios
 | Metric / View | Key Takeaway | Notes |
