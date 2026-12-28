@@ -19,8 +19,8 @@ Quantitative short-rate risk and dependence study refactored from graduate cours
 ## Risk Attribution & Stress Scenarios
 | Metric / View | Key Takeaway | Notes |
 | :--- | :--- | :--- |
-| $\text{VaR}_{99\%}$ & ES | Payer swap dominates portfolio risk | Check exact numbers from `01_walkthrough.ipynb` |
-| Leave-one-out | Removing swap cuts $\text{VaR}_{99\%}$ sharply (~85% in notes) | FRA and call act as partial offsets |
+| VaR 99% & ES | Payer swap dominates portfolio risk | Check exact numbers from `01_walkthrough.ipynb` |
+| Leave-one-out | Removing swap cuts VaR 99% sharply (~85% in notes) | FRA and call act as partial offsets |
 | Deterministic shocks | Concavity/convexity & horizon effects | Bull steepener vs. upward rate shocks |
 
 - ![Leave-One-Out Risk](outputs/figures/leave_one_out_var.png)
