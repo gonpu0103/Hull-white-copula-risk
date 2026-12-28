@@ -1,6 +1,6 @@
 # Hull-White Short-Rate Risk & Copula Dependence Analysis
 
-Quantitative short-rate risk and dependence study refactored from graduate coursework (`WISM410`), separating modular code (`src/`), narrative execution (`notebooks/`), exported figures (`outputs/figures/`), and the original report annex (`reports/`).
+Quantitative short-rate risk and dependence study refactored from graduate coursework (`WISM410`, Utrecht University), separating modular code (`src/`), narrative execution (`notebooks/`), exported figures (`outputs/figures/`), and the original report annex (`reports/`).
 
 ## Executive Summary
 - Models interest-rate risk and tail dependence across a portfolio combining a payer swap, a FRA, and a call/option leg under a one-factor Hull-White short-rate framework.
@@ -27,7 +27,7 @@ Quantitative short-rate risk and dependence study refactored from graduate cours
 - ![Stress Scenarios](outputs/figures/scenarios_pnl.png)
 
 ## Dependence & Wrong-Way Risk
-- Compares Gaussian and Student-$t$ ($\nu = 4$) copulas, highlighting heavier tail risk under $t$ dependence.
+- Compares Gaussian and Student$-t$ ($\nu = 4$) copulas, highlighting heavier tail risk under $t$ dependence.
 - Discusses wrong-way risk sign interpretation under the portfolio weights ($w_{10y}, w_g$), noting where a $+3\text{ bp}$ move in $\Delta g$ can partially offset rather than worsen exposure.
 - ![Copula Tails](outputs/figures/copula_tails.png)
 
