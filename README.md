@@ -23,13 +23,12 @@ Quantitative short-rate risk and dependence study refactored from graduate cours
 | Leave-one-out | Removing swap cuts VaR 99% sharply (~85% in notes) | FRA and call act as partial offsets |
 | Deterministic shocks | Concavity/convexity & horizon effects | Bull steepener vs. upward rate shocks |
 
-- ![Leave-One-Out Risk](outputs/figures/leave_one_out_var.png)
-- ![Stress Scenarios](outputs/figures/scenarios_pnl.png)
+
 
 ## Dependence & Wrong-Way Risk
 - Compares Gaussian and Student-t ($\nu = 4$) copulas, highlighting heavier tail risk under $t$ dependence.
 - Discusses wrong-way risk sign interpretation under the portfolio weights ($w_{10y}, w_g$), noting where a $+3\text{ bp}$ move in $\Delta g$ can partially offset rather than worsen exposure.
-- ![Copula Tails](outputs/figures/copula_tails.png)
+
 
 ## Known Issues & Reconciliation Notes
 - Reconcile the ESG step-up swap schedule implementation against the report specification.
