@@ -1,6 +1,6 @@
 # Hull-White Short-Rate Risk & Copula Dependence Analysis
 
-Quantitative short-rate risk and dependence study refactored from graduate coursework (`WISM410`, Utrecht University), separating modular code (`src/`), narrative execution (`notebooks/`), exported figures (`outputs/figures/`), and the original report annex (`reports/`).
+Quantitative short-rate risk and dependence study refactored from graduate coursework (`WISM410`, Utrecht University), separating modular code (`src/`), narrative execution (`notebooks/`), exported figures (`outputs/`), and the original report annex (`reports/`).
 
 ## Executive Summary
 - Models interest-rate risk and tail dependence across a portfolio combining a payer swap, a FRA, and a call/option leg under a one-factor Hull-White short-rate framework.
@@ -8,18 +8,18 @@ Quantitative short-rate risk and dependence study refactored from graduate cours
 
 ## Repository Structure
 - `src/`: reusable modules (`curve.py`, `hull_white.py`, `risk_metrics.py`, `copulas.py`).
-- `notebooks/01_walkthrough.ipynb`: step-by-step execution and commentary.
-- `outputs/figures/`: exported charts linked below.
+- `notebooks/full_code.ipynb`: step-by-step execution and commentary.
+- `outputs/`: exported charts linked below.
 - `reports/`: original coursework PDF kept as an annex.
 
 ## Calibration & Model Assumptions
 - Validates theoretical vs. Monte Carlo discount factors $P(0,T)$ and documents the approximation of treating $\theta(t)$ as roughly constant over short horizons (e.g., 10 business days).
-- ![Calibration Curve](outputs/figures/calibration_curve.png)
+- ![Calibration Curve](outputs/calibration_curve.png)
 
 ## Risk Attribution & Stress Scenarios
 | Metric / View | Key Takeaway | Notes |
 | :--- | :--- | :--- |
-| VaR 99% & ES | Payer swap dominates portfolio risk | Check exact numbers from `01_walkthrough.ipynb` |
+| VaR 99% & ES | Payer swap dominates portfolio risk | Check exact numbers from `full_code.ipynb` |
 | Leave-one-out | Removing swap cuts VaR 99% sharply (~85% in notes) | FRA and call act as partial offsets |
 | Deterministic shocks | Concavity/convexity & horizon effects | Bull steepener vs. upward rate shocks |
 
