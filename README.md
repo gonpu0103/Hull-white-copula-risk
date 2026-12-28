@@ -27,7 +27,7 @@ Quantitative short-rate risk and dependence study refactored from graduate cours
 - ![Stress Scenarios](outputs/figures/scenarios_pnl.png)
 
 ## Dependence & Wrong-Way Risk
-- Compares Gaussian and Student$-t$ ($\nu = 4$) copulas, highlighting heavier tail risk under $t$ dependence.
+- Compares Gaussian and Student-t ($\nu = 4$) copulas, highlighting heavier tail risk under $t$ dependence.
 - Discusses wrong-way risk sign interpretation under the portfolio weights ($w_{10y}, w_g$), noting where a $+3\text{ bp}$ move in $\Delta g$ can partially offset rather than worsen exposure.
 - ![Copula Tails](outputs/figures/copula_tails.png)
 
