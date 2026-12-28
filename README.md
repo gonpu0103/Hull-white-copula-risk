@@ -14,7 +14,7 @@ Quantitative short-rate risk and dependence study refactored from graduate cours
 
 ## Calibration & Model Assumptions
 - Validates theoretical vs. Monte Carlo discount factors $P(0,T)$ and documents the approximation of treating $\theta(t)$ as roughly constant over short horizons (e.g., 10 business days).
-- ![Calibration Curve](outputs/calibration_curve.png)
+- ![Calibration Curve](outputs/calibration_theta.png)
 
 ## Risk Attribution & Stress Scenarios
 | Metric / View | Key Takeaway | Notes |
